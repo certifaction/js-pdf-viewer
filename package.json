@@ -28,17 +28,17 @@
         "vue-i18n": "^8.28"
     },
     "devDependencies": {
-        "@certifaction/prettier-config": "^19.0.0",
+        "@certifaction/prettier-config": "^20.0.0",
         "@eslint/js": "^10.0.1",
-        "@prettier/plugin-oxc": "^0.2.3",
-        "eslint": "^10.14.0",
-        "eslint-config-prettier": "^10.1.8",
-        "eslint-plugin-oxlint": "^1.90.0",
-        "eslint-plugin-vue": "^10.12.0",
+        "@prettier/plugin-oxc": "^0.2.4",
+        "eslint": "^10.16.0",
+        "eslint-config-prettier": "^10.1.9",
+        "eslint-plugin-oxlint": "^1.95.0",
+        "eslint-plugin-vue": "^10.12.1",
         "globals": "^17.14.0",
-        "npm-run-all2": "^9.0.4",
-        "oxlint": "^1.90.0",
-        "prettier": "^3.9.10",
+        "npm-run-all2": "^9.1.0",
+        "oxlint": "^1.95.0",
+        "prettier": "^3.10.1",
         "vue": "^2.7.16"
     }
 }
