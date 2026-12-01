@@ -15,7 +15,7 @@ jobs:
   publish:
     name: Publish to GitHub Packages (npm)
     if: ${{ github.event.pull_request.merged == true && startsWith(github.head_ref, 'releases/') == true }}
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Checkout
         uses: actions/checkout@v7
